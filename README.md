@@ -35,7 +35,7 @@ Prodigy-Infotech-Task-3
 This task demonstrates how data cleaning and exploratory data analysis can be used to extract meaningful insights from real-world datasets. Histograms, bar charts, and heatmaps provide an effective way to understand data distribution, relationships, and patterns across features.
 
 👤 Author
-Darshana Mancharkar
+Riddhi Madane
 Data Science Intern – Prodigy Infotech
 
 ⭐ Acknowledgment
